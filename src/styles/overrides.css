@@ -1,0 +1,86 @@
+/* khối liên hệ cuối trang dự án: cùng bố cục với trang chính, trải hết chiều ngang */
+#d section.pj-sec{max-width:none;padding:0;margin:72px 0 0}
+#d .pj-next{border-bottom:0}
+#d section.pj-contact{max-width:none;margin:0 -2vw;padding:74px 1.4vw 0;border-top:1px solid #e3e6e1}
+/* cỡ chữ trang chi tiết dự án theo ảnh mẫu */
+#d #body h2.dt{font-size:clamp(2.4rem,7.5vw,11rem)}
+#d .dhead .lead{font-size:clamp(1.05rem,.98vw,1.4rem);line-height:1.45;max-width:23em}
+#d .dtb{font-size:clamp(12px,.6vw,14px)}
+#d .dtb th{font-size:12px}
+#d .dtb th,#d .dtb td{padding:8px 14px}
+#d .pj-notes{font-size:clamp(1rem,.96vw,1.35rem);line-height:1.45;max-width:25em}
+#d .pj-share{font-size:clamp(1.25rem,1.7vw,2.4rem);line-height:1.2;padding:8px}
+#d .pj-next b{font-size:clamp(2.2rem,4vw,6rem)}
+#d .pj-next i{font-size:0;width:clamp(48px,4.1vw,110px);aspect-ratio:139/58;background:#5ec98a;-webkit-mask:var(--arw) center/contain no-repeat;mask:var(--arw) center/contain no-repeat}
+#d{--arw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 139 58'%3E%3Cpath d='M0 23H110L97 1H110C116 13 126 22 139 29C126 36 116 45 110 57H97L110 36H0Z'/%3E%3C/svg%3E")}
+#d .pj-contact .cq{font-size:12px;font-weight:400}
+/* cỡ chữ trang chính theo ảnh mẫu */
+nav a{font-size:clamp(12px,.6vw,15px)}
+#th{width:36px;height:36px;font-size:15px}
+.ph h2,.jh h2,.abt h2{font-size:clamp(2.6rem,4.1vw,7rem);font-weight:800;font-stretch:106%}
+.q,.ph .q,.jh .q,.cols-h{font-size:12px}
+.ph .q,.jh .q,.cols-h,.cq{font-weight:400}
+#projects{padding-top:40px}
+.cols-h{margin-top:48px;padding-bottom:10px}
+.row{padding-top:12px;padding-bottom:14px}
+.row b{font-size:clamp(1.3rem,1.45vw,2.2rem);font-stretch:85%}
+.row span{font-size:clamp(12.5px,.6vw,15px)}
+.row small,.row em{font-size:12px}
+.jp{font-size:14px;max-width:34em;margin:18px 0 40px}
+.join button small{font-size:11px}
+.sql{font-size:12px}
+.xh{padding-top:40px;padding-bottom:40px}
+.job{padding-top:30px;padding-bottom:32px}
+.when{font-size:12px}
+.what{max-width:650px}
+.what h3{font-size:clamp(1.5rem,1.73vw,2.6rem);font-stretch:88%}
+.role{font-size:clamp(1.05rem,.96vw,1.5rem);margin:8px 0}
+.desc{font-size:clamp(14px,.7vw,17px);max-width:40em}
+.pts{gap:20px 25px;margin:22px 0 18px}
+.pts div{padding-top:10px}
+.pts h4{font-size:14px}
+.pts p{font-size:12px}
+.chips span{font-size:11px;padding:2px 8px}
+.abt p{font-size:clamp(1.05rem,.96vw,1.4rem)}
+.sktab div{grid-template-columns:96px 1fr;padding:8px 0}
+.sktab dt{font-size:12px}
+.sktab dd{font-size:13px}
+.cvb{padding:10px 16px;font-size:13px}
+@media(min-width:761px){.join button{height:34px;font-size:13px}}
+@media(min-width:861px){.abt>*{max-width:max(21.6vw,24rem)}}
+/* hiệu ứng trang dự án: hiện chữ và di chuột */
+#d .crumb{width:max-content;max-width:100%}
+#d .wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.22em;margin-bottom:-.22em}
+#d .ch{display:inline-block;transition:transform .45s cubic-bezier(.7,0,.2,1) calc(var(--i)*16ms)}
+#d .pj-next .ch{text-shadow:0 1.6em 0 #5ec98a}
+#d .pj-share .ch{text-shadow:0 1.6em 0 #07130c}
+#d .pj-next:hover .ch,#d .pj-next:focus-visible .ch,#d .pj-share:hover .ch,#d .pj-share:focus-visible .ch{transform:translateY(-1.6em)}
+#d .pj-next:hover i,#d .pj-next:focus-visible i{transform:none;animation:arw .7s cubic-bezier(.7,0,.2,1)}
+@keyframes arw{45%{transform:translateX(70%);opacity:0}46%{transform:translateX(-70%);opacity:0}}
+#d .pj-share{position:relative;isolation:isolate}
+#d .pj-share::before{content:'';position:absolute;inset:0;z-index:-1;background:#5ec98a;transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.7,0,.2,1)}
+#d .pj-share:hover,#d .pj-share:focus-visible{background:none;color:#07130c}
+#d .pj-share:hover::before,#d .pj-share:focus-visible::before{transform:scaleX(1);transform-origin:left}
+#d .pj-share small{transition:transform .4s,color .25s}
+#d .pj-share:hover small,#d .pj-share:focus-visible small{color:#07130c;transform:translateX(-10px)}
+@media(prefers-reduced-motion:reduce){#d .ch,#d .pj-share::before,#d .pj-share small{transition:none}#d .pj-next i{animation:none!important}}
+/* nền xám rất đậm, dịu hơn đen tuyền */
+:root{--bg:#111312;--ink:#e3e6e1;--mute:#9aa29c;--line:#2a2e2b}
+html{scrollbar-color:#5ec98a #111312}
+body{background:var(--bg)}
+nav{background:#111312cc}
+.btn,.ent{background:var(--bg)}
+.btn.main,.ent-h{background:var(--ink);color:var(--bg)}
+.portrait{background:var(--ink)}
+
+/* rê chuột vào project */
+#pv { width: clamp(180px, 14vw, 250px) }
+@media (prefers-reduced-motion: no-preference) {
+  .row::after { transform-origin: right; transition: transform .55s cubic-bezier(.22,1,.36,1) }
+  .row:hover::after, .row:focus-visible::after { transform-origin: left }
+  .row b { transition: transform .55s cubic-bezier(.22,1,.36,1) }
+  #pv.soft { transform-origin: left center; transition: opacity .3s ease, scale .5s cubic-bezier(.22,1,.36,1) }
+}
+
+/* trang chi tiết: mũi tên next record không làm hiện thanh cuộn ngang */
+#d { overflow-x: hidden }

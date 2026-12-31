@@ -1,0 +1,55 @@
+#d{background:#111312;color:#e3e6e1;padding-left:2vw;padding-right:2vw}
+.crumb{font:13px ui-monospace,Consolas,monospace;color:#9aa29c;margin:18px 0 8px}
+.crumb button{all:unset;cursor:pointer;color:#e3e6e1;border-bottom:1px solid #5ec98a}
+.crumb button:focus-visible{outline:2px solid #5ec98a}
+#body h2.dt{font-size:clamp(2.4rem,8.4vw,9rem);line-height:1.08;letter-spacing:-.025em;text-transform:none;margin:0 0 .2em;overflow-wrap:anywhere}
+.dhead{display:grid;grid-template-columns:1fr 40%;gap:6vw;align-items:start;margin-bottom:48px}
+.dhead .lead{margin:0;max-width:32em;font-size:clamp(1.05rem,1.35vw,1.6rem);line-height:1.45}
+.dtb{width:100%;border-collapse:collapse;border:1px solid #e3e6e1;border-top-width:3px;font-size:14px}
+.dtb tr+tr{border-top:1px solid #ffffff26}
+.dtb th,.dtb td{padding:14px 18px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+.dtb th{width:24%;font:600 13px ui-monospace,Consolas,monospace;white-space:nowrap}
+.dtb th b{color:#5ec98a;margin-right:6px}
+.dtb a{color:inherit;text-underline-offset:4px}.dtb a:hover{color:#5ec98a}
+@media(max-width:760px){.dhead{grid-template-columns:1fr;gap:20px}.dtb th,.dtb td{padding:10px 12px}}
+/* dải nền tối ngăn cách phần thông tin với ảnh dự án */
+#d #body .cols{display:block;margin:0 -2vw -40px;padding:64px 5vw 56px;background:#080808}
+#d #body .cols>div{max-width:1280px;margin:0 auto}
+#d #body .cols>div+div{margin-top:40px}
+#d #body .stage{border:4px solid #303231;border-radius:10px}
+#d #body .th{justify-content:center}
+@media(max-width:760px){#d #body .cols{padding:32px 4vw 40px}}
+#d #body .cols{margin:0 -2vw}
+.pj-cap,.pj-lab,.pj-share small{font:12px ui-monospace,Consolas,monospace;color:#9aa29c}
+.pj-cap{margin:16px 0 0}
+.pj-sec{display:grid;grid-template-columns:25% 1fr;gap:2vw;margin-top:72px}
+.pj-notes{max-width:34em;line-height:1.6;font-size:clamp(1rem,1.15vw,1.25rem)}
+.pj-notes>:first-child{margin-top:0}
+.pj-list{border-top:1px solid #e3e6e1}
+.pj-share{display:flex;justify-content:space-between;align-items:baseline;gap:16px;width:100%;padding:12px 8px;background:none;border:0;border-bottom:1px solid #ffffff26;color:#e3e6e1;font:inherit;font-weight:700;font-size:clamp(1.25rem,2vw,2rem);text-align:left;cursor:pointer;transition:background-color .25s,color .25s}
+.pj-share small{text-align:right;font-weight:400}
+.pj-share:hover,.pj-share:focus-visible{background:#e3e6e1;color:#111312}
+.pj-share:hover small,.pj-share:focus-visible small{color:#333}
+@media(max-width:760px){.pj-sec{grid-template-columns:1fr;margin-top:40px}}
+.pj-next{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:24px;width:100%;margin-top:96px;padding:18px 0 12px;background:none;border:0;border-top:1px solid #e3e6e1;border-bottom:1px solid #e3e6e1;color:#e3e6e1;text-align:left;cursor:pointer}
+.pj-next .pj-lab{grid-column:1/-1}
+.pj-next b{font:800 clamp(2.4rem,6vw,7rem)/1.15 Anybody,sans-serif;overflow-wrap:anywhere}
+.pj-next i{font-style:normal;font-size:clamp(2.4rem,6vw,7rem);color:#5ec98a;transition:transform .25s}
+.pj-next:hover i,.pj-next:focus-visible i{transform:translateX(-14px)}
+.pj-contact{margin-top:90px}
+/* "Email me" nhỏ gọn, mũi tên nằm sát mép phải */
+.emme{font-size:clamp(2.2rem,7vw,9rem);justify-content:space-between;padding:1.4vw 1vw}
+.emme i{margin-left:auto}
+/* cụm liên hệ gọn theo ảnh mẫu */
+.emme{font-size:clamp(2.2rem,7vw,9rem);padding:1.5vw .9vw 1.2vw;line-height:1}
+.cfoot{margin-top:40px}
+.links a{grid-template-columns:90px 1fr;gap:8px;padding:9px 6px}
+.links b{font-size:12px;font-weight:400}
+.links span{font-size:14px}
+.cfoot footer{font-size:12.5px;line-height:1.55;max-width:30em}
+.cfoot footer p{font-size:inherit}
+.cfoot footer .q{margin-top:12px}
+.emme{padding:1.15vw .1vw 0 .9vw;line-height:.9;padding-bottom:.1vw}
+.emme i{flex:none;font-size:0;width:7.2vw;height:3vw;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 139 58'%3E%3Cpath d='M0 23H110L97 1H110C116 13 126 22 139 29C126 36 116 45 110 57H97L110 36H0Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 139 58'%3E%3Cpath d='M0 23H110L97 1H110C116 13 126 22 139 29C126 36 116 45 110 57H97L110 36H0Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.links a{padding:8px 6px}
+.cfoot{margin-top:32px}

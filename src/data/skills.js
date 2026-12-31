@@ -1,0 +1,1 @@
+export const SK=['C#','ASP.NET Core','EF Core','SQL Server','Identity','Swagger','Cisco','VLAN','VPN','Packet Tracer','AI APIs','SQL','Scrum','GitHub','Documentation'],USE=[[0,1,2,3,4],[0,1,5],[6,7,8,9,14],[10],[0,1,2],[12,13],[14],[11]];
